@@ -1,0 +1,25 @@
+# Local-only notes, plans and work files
+/local-notes/
+/scratch/
+
+# Disc images and virtual machine disks are never committed
+*.iso
+*.img
+*.qcow2
+*.vmdk
+*.vdi
+*.vhdx
+
+# .NET build output
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+.idea/
+*.swp
+
+# Release artifacts and test output
+/packaging/out/
+TestResults/
