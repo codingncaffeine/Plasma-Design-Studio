@@ -20,8 +20,8 @@ icons, cursor, fonts, wallpapers, terminal and editor colors together, and every
   and a plain restore script do the same if the app is gone.
 - **A check after system updates.** The app confirms that the parts of Plasma a theme relies on still behave the
   same, and returns any that do not to the stock look.
-- **Bundled looks.** Original designs, and looks in the style of earlier desktop eras, starting with a late-2000s
-  glass style. All artwork is drawn for this project.
+- **Bundled looks.** The first release ships one: a late-2000s glass style. More looks in the style of earlier
+  desktop eras follow. All artwork is drawn for this project.
 
 It targets KDE Plasma 6. The oldest supported version is not decided yet.
 
